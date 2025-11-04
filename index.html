@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cet Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="site-wrapper">
+        <header>
+            <nav class="navbar">
+                <div class="logo">🐾 Cet Hub</div>
+                <ul class="nav-links">
+                    <li><a href="./index.html">Főoldal</a></li>
+                    <li><a href="./video.html">Videók</a></li>
+                    <li><a href="./galeria.html">Galéria</a></li>
+                    <li><a href="./kapcsolatok.html">Kapcsolat</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="content">
+            <h1 class="hero-title">Üdv a Cet Hubon!</h1>
+            <h3 class="h3css">Teljesen ingyenes, teljesen vírusmentes</h3>
+
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <span>© <span id="year">2025</span> Cet Hub</span>
+                <span class="footer-right">Minden jog fenntartva</span>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
